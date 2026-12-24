@@ -34,27 +34,32 @@
   <a class="name" href="#top">Nandini Sakhare</a>
   <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
-    <a href="#work">Work</a>
-    <a href="#research">Research</a>
+    <a href="#jet">JET Connectivity</a>
+    <a href="#imperial">Imperial</a>
+    <a href="#vodafone">Vodafone</a>
     <a href="#skills">Skills</a>
-    <a href="#education">Education</a>
     <a href="#contact">Contact</a>
   </nav>
   <button id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
 </header>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="edge-side" clipPathUnits="objectBoundingBox"><path d="M.06 0C.14 .08 .14 .17 .06 .25S-.02 .42 .06 .5 .14 .67 .06 .75 -.02 .92 .06 1L1 1 1 0Z"/></clipPath><clipPath id="edge-top" clipPathUnits="objectBoundingBox"><path d="M0 .05C.08 .12 .17 .12 .25 .05S.42 -.02 .5 .05 .67 .12 .75 .05 .92 -.02 1 .05L1 1 0 1Z"/></clipPath></svg>
+
 <main id="main">
+<svg id="route" aria-hidden="true"></svg>
+
 <section class="hero" id="top">
   <div class="intro">
     <h1>Nandini Sakhare</h1>
     <p class="lead">I build, test and troubleshoot 5G networks.</p>
-    <p>I am a systems engineer at JET Connectivity in Farnborough, working on private 5G. Before that I operated 4G/5G core infrastructure for 10M+ subscribers at Vodafone Idea, then took an MSc at Imperial College London.</p>
+    <p>I am a systems engineer at JET Connectivity, working on private 5G. Before that I took an MSc at Imperial College London, and operated 4G/5G core networks for 10M+ subscribers at Vodafone Idea. Follow the line to see the route.</p>
     <p class="actions"><a class="btn" href="Nandini_Sakhare_CV.pdf">Download CV</a><a class="btn line" href="mailto:nandinisakhare05@gmail.com">Email me</a><a class="btn line" href="https://linkedin.com/in/nandini-sakhare/">LinkedIn</a></p>
   </div>
-  <img src="images/nandini.webp" srcset="images/nandini-480.webp 480w, images/nandini.webp 840w" sizes="(max-width:760px) 100vw, 42vw" width="840" height="1120" alt="Nandini Sakhare" fetchpriority="high">
+  <img src="images/nandini.webp" srcset="images/nandini-480.webp 480w, images/nandini.webp 840w" sizes="(max-width:760px) 100vw, 44vw" width="840" height="1120" alt="Nandini Sakhare" fetchpriority="high">
 </section>
 
-<section class="band" aria-label="Key figures">
+<section aria-label="Key figures">
+  <div class="hop" data-to="left"></div>
   <dl class="figures">
     <div><dt>subscribers on the core network I helped run</dt><dd>10M+</dd></div>
     <div><dt>core network uptime sustained</dt><dd>99.9%</dd></div>
@@ -63,46 +68,30 @@
   </dl>
 </section>
 
-<section class="band" id="work">
-  <h2>Work</h2>
-  <article class="job">
-    <div class="when"><h3>Systems Engineer</h3><p><b>JET Connectivity</b><br>Farnborough, UK<br>Sep 2026 to present</p><p>Private 5G networks for hard-to-reach places on land and at sea.</p></div>
-    <ul>
-      <li>Lead technical investigations into connectivity faults, from the radio link through the 5G core to IP routing.</li>
-      <li>Set up edge computers and 5G standalone networks, and test that data flows end to end.</li>
-      <li>Lead device compatibility testing and write the investigation reports.</li>
-      <li>Support factory acceptance and soak testing, and live network support.</li>
-      <li>Contribute to requirements, design reviews and change control.</li>
+<section class="place" id="jet">
+  <h2 data-stop>Farnborough</h2>
+  <p class="when"><b>JET Connectivity</b>, September 2026 to now</p>
+  <div class="block cols">
+    <div><h3>Systems Engineer</h3><p class="big" style="margin-top:20px">Private 5G networks for hard-to-reach places on land and at sea.</p></div>
+    <ul class="duties">
+      <li><b>Fault investigation</b><span>I lead technical investigations, from the radio link through the 5G core to IP routing.</span></li>
+      <li><b>Network set-up</b><span>I set up edge computers and 5G standalone networks, and test that data flows end to end.</span></li>
+      <li><b>Device testing</b><span>I lead compatibility testing and write the investigation reports.</span></li>
+      <li><b>Test and support</b><span>I support factory acceptance and soak testing, and live network support.</span></li>
+      <li><b>Design input</b><span>I contribute to requirements, design reviews and change control.</span></li>
     </ul>
-  </article>
-  <article class="job">
-    <div class="when"><h3>Data Core Network Engineer</h3><p><b>Vodafone Idea</b><br>Nagpur, India<br>Aug 2023 to Jul 2024</p>
-      <figure><img src="images/vodafone-award.webp" width="960" height="644" loading="lazy" alt="Nandini holding a framed Certificate of Excellence beside a Nagpur Gladiators banner"><figcaption>Certificate of Excellence, Best Zone Member for Nagpur, Q4 FY24</figcaption></figure></div>
-    <ul>
-      <li>Operated the live 4G/5G core (MME, SGW, PGW) for 10M+ subscribers and sustained 99.9% uptime.</li>
-      <li>Wrote Python fault detection with thresholds for each node and each KPI. A fault had to show in two cycles before it raised an alarm, which cut false alarms. Downtime fell by 25% within six months.</li>
-      <li>Completed every scheduled maintenance window with zero downtime, using change control and rollback plans.</li>
-      <li>Restored VoLTE for roaming customers after tracing the fault to a misconfigured IMS parameter.</li>
-      <li>Planned capacity for peak events and worked with vendors on NR traffic migration design.</li>
-    </ul>
-  </article>
-  <article class="job">
-    <div class="when"><h3>Core Cluster Operations Intern</h3><p><b>Vodafone Idea</b><br>Pune, India<br>Jan 2023 to Apr 2023</p></div>
-    <ul>
-      <li>Monitored KPIs and alarms on LTE core elements during 24/7 operations.</li>
-      <li>Wrote incident response procedures that improved response time by 15%.</li>
-    </ul>
-  </article>
+  </div>
 </section>
 
-<section class="band tint" id="research">
-  <h2>Research</h2>
-  <div class="split">
+<section class="place right tint" id="imperial">
+  <div class="hop" data-to="right"></div>
+  <h2 data-stop>London</h2>
+  <p class="when"><b>Imperial College London</b>, 2024 to 2026</p>
+  <div class="block cols even">
     <div>
-      <h3>Separating heart and lung sounds</h3>
-      <p>When a doctor listens to a chest, the heartbeat covers the breathing. For my MSc dissertation I built a MATLAB pipeline that takes four microphone signals, separates heart from lungs with tensor decomposition (CPD/PARAFAC), then classifies the lung sound into six types.</p>
+      <h3>MSc Communications and Signal Processing</h3>
+      <p>My dissertation separates heart sounds from lung sounds. When a doctor listens to a chest, the heartbeat covers the breathing. I built a MATLAB pipeline that takes four microphone signals, pulls the two apart with tensor decomposition (CPD/PARAFAC), then classifies the lung sound into six types.</p>
       <p>A Random Forest reached <b>80.95%</b> cross-validation accuracy on the separated lung sounds. A linear SVM on the unseparated mixtures scored 97.93%, but it relied partly on heart sounds. Separation gives up some accuracy for features a clinician can interpret.</p>
-      <p class="small">“Tensor-Based Convolutive Blind Source Separation for Pulmonary Sound Processing”, supervised by Prof. Saeid Sanei. The recordings come from a clinical manikin (HLS-CMDS dataset) and were mixed in simulation.</p>
     </div>
     <div>
       <h4>Recordings of each sound identified correctly</h4>
@@ -114,27 +103,79 @@
         <p style="--v:78.6%"><span>Pleural rub</span><i></i><b>22 of 28</b></p>
         <p style="--v:60.7%"><span>Rhonchi</span><i></i><b>17 of 28</b></p>
       </div>
-      <p class="small">Random Forest, after separation. Rhonchi were the hardest to tell apart.</p>
+      <p class="small">Random Forest, after separation. “Tensor-Based Convolutive Blind Source Separation for Pulmonary Sound Processing”, supervised by Prof. Saeid Sanei. Recordings from a clinical manikin (HLS-CMDS dataset), mixed in simulation.</p>
     </div>
   </div>
-
-  <h3 class="gap">IEEE papers</h3>
-  <ul class="papers">
-    <li><a href="https://doi.org/10.1109/ICETEMS56252.2022.10093543">Performance Evaluation of Predictive Models for Breast Cancer Classification</a><p>First author, ICETEMS 2022. Compared five models. KNN did best, with 98.24% accuracy and 99.18% precision.</p></li>
-    <li><a href="https://doi.org/10.1109/ICIDCA56705.2023.10099906">Deploying a Sliding Gate by Utilizing Computer Vision and Machine Learning Techniques</a><p>Co-author, ICIDCA 2023. A gate prototype that opens by face recognition, using a Raspberry Pi and an ESP8266.</p></li>
-    <li><a href="https://doi.org/10.1109/ICETEMS56252.2022.10093641">Framework for Alzheimer Diseases Classification using Machine Learning Algorithms</a><p>Co-author, ICETEMS 2022. SVM reached 96% accuracy on a dataset of 373 patients.</p></li>
-  </ul>
-
-  <h3 class="gap">Wireless projects from my MSc</h3>
-  <ul class="papers two">
-    <li><b>OFDM and MIMO</b><p>Simulated OFDM over multipath channels in MATLAB, measured error rates for different cyclic prefixes and modulation orders, designed MIMO precoders in CVX, and compared LS with MMSE channel estimation.</p></li>
-    <li><b>Adaptive filtering</b><p>Implemented LMS, NLMS, CLMS and ACLMS, and applied them to channel identification, self-interference cancellation and wind speed prediction.</p></li>
-  </ul>
+  <div class="block cols even">
+    <div><h3>OFDM and MIMO</h3><p>I simulated OFDM over multipath channels in MATLAB, measured error rates for different cyclic prefixes and modulation orders, designed MIMO precoders in CVX, and compared LS with MMSE channel estimation.</p></div>
+    <div><h3>Adaptive filtering</h3><p>I implemented LMS, NLMS, CLMS and ACLMS, and applied them to channel identification, self-interference cancellation and wind speed prediction.</p></div>
+  </div>
+  <div class="block cols">
+    <div>
+      <h3>Postgraduate Representative of the Year 2025</h3>
+      <p>Imperial College Union gave me this award for representing 150+ MSc students on curriculum and welfare. My MSc was funded by the Rajarshi Shahu Maharaj Foreign Scholarship from the Government of Maharashtra.</p>
+      <p><a href="https://www.imperial.ac.uk/electrical-engineering/study/postgraduate/nandini/">Read my profile on Imperial’s website</a></p>
+    </div>
+    <div class="photos">
+      <figure><img src="images/union-award.webp" width="960" height="707" loading="lazy" alt="Nandini receiving her certificate at the Imperial College Union Awards"><figcaption>Union Awards, June 2025</figcaption></figure>
+      <figure><img src="images/rep-recognition.webp" width="960" height="720" loading="lazy" alt="Nandini in front of an Imperial screen announcing her award"><figcaption>Department news at Imperial</figcaption></figure>
+    </div>
+  </div>
 </section>
 
-<section class="band" id="skills">
-  <h2>Skills</h2>
-  <dl class="skills">
+<section class="place" id="vodafone">
+  <div class="hop" data-to="left"></div>
+  <h2 data-stop>Nagpur</h2>
+  <p class="when"><b>Vodafone Idea</b> and <b>YCCE</b>, 2019 to 2024</p>
+  <div class="block cols even">
+    <div>
+      <h3>Data Core Network Engineer</h3>
+      <p class="small">Vodafone Idea, August 2023 to July 2024</p>
+      <ul class="list" style="margin-top:20px">
+        <li>Operated the live 4G/5G core (MME, SGW, PGW) for 10M+ subscribers and sustained 99.9% uptime.</li>
+        <li>Wrote Python fault detection that helped cut downtime by 25% within six months.</li>
+        <li>Completed every scheduled maintenance window with zero downtime, using change control and rollback plans.</li>
+        <li>Restored VoLTE for roaming customers after tracing the fault to a misconfigured IMS parameter.</li>
+        <li>Planned capacity for peak events and worked with vendors on NR traffic migration design.</li>
+      </ul>
+    </div>
+    <div class="demo">
+      <h3>How the fault detection avoided false alarms</h3>
+      <svg viewBox="0 0 360 214" role="img" aria-label="Bars for eight cycles. One bar above the threshold on its own is ignored. Two in a row raise an alarm.">
+        <g fill="#6f8cba"><rect x="14" y="138" width="30" height="42" rx="4"/><rect x="56" y="124" width="30" height="56" rx="4"/><rect x="140" y="132" width="30" height="48" rx="4"/><rect x="182" y="120" width="30" height="60" rx="4"/><rect x="308" y="134" width="30" height="46" rx="4"/></g>
+        <rect x="98" y="56" width="30" height="124" rx="4" fill="#dbe5f5"/>
+        <g fill="#ee5f45"><rect x="224" y="52" width="30" height="128" rx="4"/><rect x="266" y="44" width="30" height="136" rx="4"/></g>
+        <path d="M8 84H352" stroke="#fff" stroke-width="2" stroke-dasharray="3 6"/>
+        <g fill="#fff"><text x="12" y="76">Threshold</text><text x="113" y="42" text-anchor="middle">Once: ignored</text><text x="262" y="30" text-anchor="middle">Twice running: alarm</text><text x="12" y="204">One bar for each cycle</text></g>
+      </svg>
+      <p class="small">Each network node and each KPI had its own threshold. A drawing of the idea, not real data.</p>
+    </div>
+  </div>
+  <div class="block cols even">
+    <div class="photos">
+      <figure><img src="images/vodafone-award.webp" width="960" height="644" loading="lazy" alt="Nandini holding a framed Certificate of Excellence beside a Nagpur Gladiators banner"><figcaption>Vodafone Idea Certificate of Excellence, Best Zone Member for Nagpur, Q4 FY24</figcaption></figure>
+      <figure><img src="images/graduation.webp" width="800" height="816" loading="lazy" alt="Nandini in graduation dress holding her degree certificate"><figcaption>Graduating from YCCE</figcaption></figure>
+    </div>
+    <div>
+      <h3>B.E. Electronics and Telecommunications Engineering</h3>
+      <p>Yeshwantrao Chavan College of Engineering, 2019 to 2023. First Class with Distinction, CGPA 8.77/10, with Honours in Computer Vision and Automation.</p>
+      <h3 style="margin-top:36px">Core Cluster Operations Intern</h3>
+      <p>Vodafone Idea, Pune, January to April 2023. I monitored LTE core KPIs and alarms during 24/7 operations, and wrote incident procedures that improved response time by 15%.</p>
+    </div>
+  </div>
+  <div class="block">
+    <h3>IEEE papers</h3>
+    <ul class="papers">
+      <li><a href="https://doi.org/10.1109/ICETEMS56252.2022.10093543">Performance Evaluation of Predictive Models for Breast Cancer Classification</a><p>First author, ICETEMS 2022. KNN did best of five models, with 98.24% accuracy and 99.18% precision.</p></li>
+      <li><a href="https://doi.org/10.1109/ICIDCA56705.2023.10099906">Deploying a Sliding Gate by Utilizing Computer Vision and Machine Learning Techniques</a><p>Co-author, ICIDCA 2023. A gate prototype that opens by face recognition, using a Raspberry Pi and an ESP8266.</p></li>
+      <li><a href="https://doi.org/10.1109/ICETEMS56252.2022.10093641">Framework for Alzheimer Diseases Classification using Machine Learning Algorithms</a><p>Co-author, ICETEMS 2022. SVM reached 96% accuracy on a dataset of 373 patients.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="place tint" id="skills" style="padding-top:clamp(56px,8vw,120px)">
+  <h2 data-stop>Skills</h2>
+  <dl class="block skills">
     <div><dt>5G and telecom</dt><dd>Private 5G, 5G SA, 5G core, gNodeB, 4G/5G core (MME, SGW, PGW), LTE, VoLTE, IMS, UE testing, 3GPP, RF troubleshooting</dd></div>
     <div><dt>Networking</dt><dd>TCP/IP, routing, switching, BGP, OSPF, NAT, DHCP, DNS, VLANs, subnetting, Wireshark, packet analysis</dd></div>
     <div><dt>Systems engineering</dt><dd>Requirements, integration, FAT and soak testing, verification and validation, design reviews, change control, technical reports</dd></div>
@@ -142,35 +183,13 @@
     <div><dt>Programming</dt><dd>Python, Bash, C, C++, SQL, MATLAB, Git</dd></div>
     <div><dt>Operations</dt><dd>24/7 on-call, incident response, root cause analysis, KPI and SLA monitoring, procedures and runbooks</dd></div>
   </dl>
+  <p class="small" style="margin-top:32px">Professional certificates through Coursera: AWS Cloud Solutions Architect (June 2024) and IBM IT Support (April 2024).</p>
 </section>
 
-<section class="band tint" id="education">
-  <h2>Education and awards</h2>
-  <div class="split">
-    <div>
-      <h3>MSc Communications and Signal Processing</h3>
-      <p><b>Imperial College London</b>, 2024 to 2026. Modules included wireless communications, advanced communication theory, adaptive signal processing, optical communication and computer vision. <a href="https://www.imperial.ac.uk/electrical-engineering/study/postgraduate/nandini/">Read my profile on Imperial’s website</a>.</p>
-      <h3>B.E. Electronics and Telecommunications Engineering</h3>
-      <p><b>Yeshwantrao Chavan College of Engineering, Nagpur</b>, 2019 to 2023. First Class with Distinction, CGPA 8.77/10, with Honours in Computer Vision and Automation.</p>
-    </div>
-    <ul class="papers">
-      <li><b>Postgraduate Representative of the Year 2025</b><p>Imperial College Union. I represented 150+ MSc students on curriculum and welfare.</p></li>
-      <li><b>Rajarshi Shahu Maharaj Foreign Scholarship</b><p>Government of Maharashtra. Fully funded scholarship for postgraduate study abroad.</p></li>
-      <li><b>Certificate of Excellence</b><p>Vodafone Idea, Best Zone Member for Nagpur, Q4 FY24.</p></li>
-      <li><b>Professional certificates</b><p>AWS Cloud Solutions Architect (June 2024) and IBM IT Support (April 2024), both through Coursera.</p></li>
-    </ul>
-  </div>
-  <div class="photos">
-    <figure><img src="images/union-award.webp" width="960" height="707" loading="lazy" alt="Nandini receiving her certificate at the Imperial College Union Awards"><figcaption>Imperial College Union Awards, June 2025</figcaption></figure>
-    <figure><img src="images/rep-recognition.webp" width="960" height="720" loading="lazy" alt="Nandini in front of an Imperial screen announcing her award"><figcaption>Department news at Imperial</figcaption></figure>
-    <figure><img src="images/graduation.webp" width="800" height="816" loading="lazy" alt="Nandini in graduation dress holding her degree certificate"><figcaption>Graduating from YCCE</figcaption></figure>
-  </div>
-</section>
-
-<section class="band navy" id="contact">
+<section class="place end" id="contact">
   <h2>Get in touch</h2>
-  <p class="wide">I am always glad to talk about 5G, wireless systems and network engineering. Email is the quickest way to reach me.</p>
-  <p class="actions"><a class="btn" href="mailto:nandinisakhare05@gmail.com">nandinisakhare05@gmail.com</a><a class="btn line" href="https://linkedin.com/in/nandini-sakhare/">LinkedIn</a><a class="btn line" href="Nandini_Sakhare_CV.pdf">Download CV</a></p>
+  <p>I am always glad to talk about 5G, wireless systems and network engineering. Email is the quickest way to reach me.</p>
+  <p class="actions" data-stop><a class="btn" href="mailto:nandinisakhare05@gmail.com">nandinisakhare05@gmail.com</a><a class="btn line" href="https://linkedin.com/in/nandini-sakhare/">LinkedIn</a><a class="btn line" href="Nandini_Sakhare_CV.pdf">Download CV</a></p>
 </section>
 </main>
 <footer><p>Nandini Sakhare, Farnborough, UK</p><p><a href="#top">Back to top</a></p></footer>
