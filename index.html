@@ -1,16 +1,16 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nandini Sakhare | Systems Engineer, Private 5G and Telecom Networks</title>
-<meta name="description" content="Systems engineer in Farnborough, UK, working on private 5G networks at JET Connectivity. Previously operated 4G/5G core infrastructure for 10M+ subscribers at Vodafone Idea. MSc, Imperial College London.">
+<title>Nandini Sakhare | Systems and Network Engineer</title>
+<meta name="description" content="Systems and network engineer in Farnborough, UK. Ran 4G/5G core networks for 10M+ subscribers at 99.9% uptime and wrote Python fault detection. Now builds private 5G at JET Connectivity. MSc, Imperial College London.">
 <link rel="canonical" href="https://nandini-sakhare.github.io/">
 <meta name="theme-color" content="#5a1a2e">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nandini-sakhare.github.io/">
-<meta property="og:title" content="Nandini Sakhare, systems engineer in private 5G">
-<meta property="og:description" content="I build, test and troubleshoot 5G networks. JET Connectivity, previously Vodafone Idea. MSc, Imperial College London.">
+<meta property="og:title" content="Nandini Sakhare, systems and network engineer">
+<meta property="og:description" content="I keep networks running and automate how faults are found. JET Connectivity, previously Vodafone Idea. MSc, Imperial College London.">
 <meta property="og:image" content="https://nandini-sakhare.github.io/images/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="style.css">
 <script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Nandini Sakhare","jobTitle":"Systems Engineer","url":"https://nandini-sakhare.github.io/","image":"https://nandini-sakhare.github.io/images/share.jpg","worksFor":{"@type":"Organization","name":"JET Connectivity"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Imperial College London"},{"@type":"CollegeOrUniversity","name":"Yeshwantrao Chavan College of Engineering"}],"knowsAbout":["Private 5G","5G core networks","Telecom networks","Network fault investigation","Signal processing"],"sameAs":["https://linkedin.com/in/nandini-sakhare/","https://www.imperial.ac.uk/electrical-engineering/study/postgraduate/nandini/"]}
+{"@context":"https://schema.org","@type":"Person","name":"Nandini Sakhare","jobTitle":"Systems Engineer","url":"https://nandini-sakhare.github.io/","image":"https://nandini-sakhare.github.io/images/share.jpg","worksFor":{"@type":"Organization","name":"JET Connectivity"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Imperial College London"},{"@type":"CollegeOrUniversity","name":"Yeshwantrao Chavan College of Engineering"}],"knowsAbout":["Network engineering","Production operations","Incident response","Python automation","Private 5G","5G core networks","Signal processing"],"sameAs":["https://linkedin.com/in/nandini-sakhare/","https://www.imperial.ac.uk/electrical-engineering/study/postgraduate/nandini/"]}
 </script>
 </head>
 <body>
@@ -34,7 +34,8 @@
   <a class="name" href="#top">Nandini Sakhare</a>
   <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
-    <a href="#jet">JET Connectivity</a>
+    <a href="#work">Work</a>
+    <a href="#jet">JET</a>
     <a href="#imperial">Imperial</a>
     <a href="#vodafone">Vodafone</a>
     <a href="#skills">Skills</a>
@@ -51,24 +52,68 @@
 <section class="hero" id="top">
   <div class="intro">
     <h1>Nandini Sakhare</h1>
-    <p class="lead">I build, test and troubleshoot 5G networks.</p>
-    <p>I am a systems engineer at JET Connectivity, working on private 5G. Before that I took an MSc at Imperial College London, and operated 4G/5G core networks for 10M+ subscribers at Vodafone Idea. Follow the line to see the route.</p>
+    <p class="lead">I keep networks running, and automate how faults are found.</p>
+    <p>At Vodafone Idea I helped run the 4G/5G core for <b>10M+ subscribers</b> at <b>99.9% uptime</b>, and my Python fault detection helped cut downtime by <b>25%</b>. I now build and troubleshoot private 5G networks as a Systems Engineer at JET Connectivity. MSc, Imperial College London.</p>
     <p class="actions"><a class="btn" href="Nandini_Sakhare_CV.pdf">Download CV</a><a class="btn line" href="mailto:nandinisakhare05@gmail.com">Email me</a><a class="btn line" href="https://linkedin.com/in/nandini-sakhare/">LinkedIn</a></p>
   </div>
   <img src="images/nandini.webp" srcset="images/nandini-480.webp 480w, images/nandini.webp 840w" sizes="(max-width:760px) 100vw, 44vw" width="840" height="1120" alt="Nandini Sakhare" fetchpriority="high">
 </section>
 
-<section class="place" id="jet">
+<section class="place" id="work">
   <div class="hop" data-to="left"></div>
-  <h2 data-stop>Farnborough</h2>
-  <p class="when"><b>JET Connectivity</b>, September 2026 to now</p>
+  <h2 data-stop>Selected work</h2>
+  <p class="when">Three problems from a live network, what I did, and what changed.</p>
+  <div class="block cols even case">
+    <div>
+      <h3>Finding faults early without crying wolf</h3>
+      <dl>
+        <dt>Problem</dt><dd>One bad reading is often noise. If every blip raises an alarm, the people on call stop trusting it.</dd>
+        <dt>What I did</dt><dd>I designed fault detection in Python. Each network node and each KPI had its own threshold, and a fault had to be confirmed over two cycles before it raised an alarm.</dd>
+        <dt>Result</dt><dd class="big">25% less downtime within six months, and faster repairs.</dd>
+      </dl>
+      <p class="small">Vodafone Idea, Data Core Network Engineer</p>
+    </div>
+    <div class="demo" id="demo">
+      <h4>Try the idea</h4>
+      <div id="chart"><svg viewBox="0 0 360 214" role="img" aria-label="Bars for eight cycles. One bar above the threshold on its own is ignored. Two in a row raise an alarm.">
+        <g fill="#a9707f"><rect x="14" y="138" width="30" height="42"/><rect x="56" y="124" width="30" height="56"/><rect x="140" y="132" width="30" height="48"/><rect x="182" y="120" width="30" height="60"/><rect x="308" y="134" width="30" height="46"/></g>
+        <rect x="98" y="56" width="30" height="124" fill="#fff"/>
+        <g fill="#e9b06a"><rect x="224" y="52" width="30" height="128"/><rect x="266" y="44" width="30" height="136"/></g>
+        <path d="M8 84H352" stroke="#fff" stroke-width="2" stroke-dasharray="3 6"/>
+        <g fill="#fff"><text x="12" y="76">Threshold</text><text x="113" y="42" text-anchor="middle">Once: ignored</text><text x="262" y="30" text-anchor="middle">Twice running: alarm</text><text x="12" y="204">One bar for each cycle</text></g>
+      </svg></div>
+    </div>
+  </div>
+  <div class="block cols even case">
+    <div>
+      <h3>Roaming customers with no VoLTE</h3>
+      <dl>
+        <dt>Problem</dt><dd>Voice over LTE had stopped working for roaming customers on the live network.</dd>
+        <dt>What I did</dt><dd>I traced the fault through the core network to one misconfigured parameter in IMS, the system that carries voice calls.</dd>
+        <dt>Result</dt><dd class="big">VoLTE restored for roaming customers.</dd>
+      </dl>
+    </div>
+    <div>
+      <h3>Changing a live network safely</h3>
+      <dl>
+        <dt>Problem</dt><dd>Upgrades and patches had to go into a network that 10M+ people were using.</dd>
+        <dt>What I did</dt><dd>I worked through formal change control, with a rollback plan and capacity planned in advance.</dd>
+        <dt>Result</dt><dd class="big">100% of scheduled maintenance windows completed with zero downtime.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="place flow" id="jet">
+  <h2 data-stop>JET Connectivity</h2>
+  <p class="when"><b>Systems Engineer</b>, Farnborough, September 2026 to now</p>
   <div class="block cols">
-    <div><h3>Systems Engineer</h3><p class="big" style="margin-top:20px">Private 5G networks for hard-to-reach places on land and at sea.</p></div>
+    <div><p class="big">Private 5G networks for hard-to-reach places on land and at sea.</p><p class="small" style="margin-top:20px"><a href="https://jet-eng.co.uk/">JET</a> designs its own 5G equipment, including pop-up base stations, rugged routers and floating buoys, to connect remote and offshore sites.</p></div>
     <ul class="duties">
+      <li><b>Network build</b><span>I built a private 5G network end to end, from the architecture and edge computing to tested connectivity.</span></li>
       <li><b>Fault investigation</b><span>I lead technical investigations, from the radio link through the 5G core to IP routing.</span></li>
-      <li><b>Network set-up</b><span>I set up edge computers and 5G standalone networks, and test that data flows end to end.</span></li>
       <li><b>Device testing</b><span>I lead compatibility testing and write the investigation reports.</span></li>
-      <li><b>Test and support</b><span>I support factory acceptance and soak testing, and live network support.</span></li>
+      <li><b>Test and support</b><span>I support factory acceptance and soak testing, and resolve live support tickets.</span></li>
       <li><b>Design input</b><span>I contribute to requirements, design reviews and change control.</span></li>
     </ul>
   </div>
@@ -76,12 +121,12 @@
 
 <section class="place right tint" id="imperial">
   <div class="hop" data-to="right"></div>
-  <h2 data-stop>London</h2>
-  <p class="when"><b>Imperial College London</b>, 2024 to 2026</p>
+  <h2 data-stop>Imperial College London</h2>
+  <p class="when"><b>MSc Communications and Signal Processing</b>, 2024 to 2026</p>
   <div class="block cols even">
     <div>
-      <h3>MSc Communications and Signal Processing</h3>
-      <p>My dissertation separates heart sounds from lung sounds. When a doctor listens to a chest, the heartbeat covers the breathing. I built a MATLAB pipeline that takes four microphone signals, pulls the two apart with tensor decomposition (CPD/PARAFAC), then classifies the lung sound into six types.</p>
+      <h3>Separating heart sounds from lung sounds</h3>
+      <p>This was my dissertation. When a doctor listens to a chest, the heartbeat covers the breathing. I built a MATLAB pipeline that takes four microphone signals, pulls the two apart with tensor decomposition (CPD/PARAFAC), then classifies the lung sound into six types.</p>
       <p>A Random Forest reached <b>80.95%</b> cross-validation accuracy on the separated lung sounds. A linear SVM on the unseparated mixtures scored 97.93%, but it relied partly on heart sounds. Separation gives up some accuracy for features a clinician can interpret.</p>
     </div>
     <div>
@@ -104,7 +149,7 @@
   <div class="block cols">
     <div>
       <h3>Postgraduate Representative of the Year 2025</h3>
-      <p>Imperial College Union gave me this award for representing 150+ MSc students on curriculum and welfare. My MSc was funded by the Rajarshi Shahu Maharaj Foreign Scholarship from the Government of Maharashtra.</p>
+      <p>Imperial College Union gave me this award for representing 150+ MSc students on curriculum and welfare. My MSc was fully funded by the Rajarshi Shahu Maharaj Foreign Scholarship from the Government of Maharashtra, which is offered to only 20 students a year.</p>
       <p><a href="https://www.imperial.ac.uk/electrical-engineering/study/postgraduate/nandini/">Read my profile on Imperial’s website</a></p>
     </div>
     <div class="photos">
@@ -116,31 +161,16 @@
 
 <section class="place" id="vodafone">
   <div class="hop" data-to="left"></div>
-  <h2 data-stop>Nagpur</h2>
-  <p class="when"><b>Vodafone Idea</b> and <b>YCCE</b>, 2019 to 2024</p>
-  <div class="block cols even">
-    <div>
-      <h3>Data Core Network Engineer</h3>
-      <p class="small">Vodafone Idea, August 2023 to July 2024</p>
-      <ul class="list" style="margin-top:20px">
-        <li>Operated the live 4G/5G core (MME, SGW, PGW) for 10M+ subscribers and sustained 99.9% uptime.</li>
-        <li>Wrote Python fault detection that helped cut downtime by 25% within six months.</li>
-        <li>Completed every scheduled maintenance window with zero downtime, using change control and rollback plans.</li>
-        <li>Restored VoLTE for roaming customers after tracing the fault to a misconfigured IMS parameter.</li>
-        <li>Planned capacity for peak events and worked with vendors on NR traffic migration design.</li>
-      </ul>
-    </div>
-    <div class="demo">
-      <h3>How the fault detection avoided false alarms</h3>
-      <svg viewBox="0 0 360 214" role="img" aria-label="Bars for eight cycles. One bar above the threshold on its own is ignored. Two in a row raise an alarm.">
-        <g fill="#a9707f"><rect x="14" y="138" width="30" height="42"/><rect x="56" y="124" width="30" height="56"/><rect x="140" y="132" width="30" height="48"/><rect x="182" y="120" width="30" height="60"/><rect x="308" y="134" width="30" height="46"/></g>
-        <rect x="98" y="56" width="30" height="124" fill="#fff"/>
-        <g fill="#e9b06a"><rect x="224" y="52" width="30" height="128"/><rect x="266" y="44" width="30" height="136"/></g>
-        <path d="M8 84H352" stroke="#fff" stroke-width="2" stroke-dasharray="3 6"/>
-        <g fill="#fff"><text x="12" y="76">Threshold</text><text x="113" y="42" text-anchor="middle">Once: ignored</text><text x="262" y="30" text-anchor="middle">Twice running: alarm</text><text x="12" y="204">One bar for each cycle</text></g>
-      </svg>
-      <p class="small">Each network node and each KPI had its own threshold. A drawing of the idea, not real data.</p>
-    </div>
+  <h2 data-stop>Vodafone Idea</h2>
+  <p class="when"><b>Data Core Network Engineer</b>, Nagpur, August 2023 to July 2024</p>
+  <div class="block cols">
+    <p class="big">Running the core network behind 10M+ mobile subscribers.</p>
+    <ul class="duties">
+      <li><b>Operations</b><span>I operated the live 4G/5G core (MME, SGW, PGW) and sustained 99.9% uptime, watching latency, throughput and packet loss.</span></li>
+      <li><b>Incidents</b><span>I resolved high severity incidents through root cause analysis and Wireshark packet analysis.</span></li>
+      <li><b>Planning</b><span>I planned capacity for peak events and worked with vendors on 5G traffic migration design.</span></li>
+      <li><b>Internship</b><span>In Pune, January to April 2023, I monitored the LTE core in 24/7 operations and wrote incident procedures that improved response time by 15%.</span></li>
+    </ul>
   </div>
   <div class="block cols even">
     <div class="photos">
@@ -150,8 +180,6 @@
     <div>
       <h3>B.E. Electronics and Telecommunications Engineering</h3>
       <p>Yeshwantrao Chavan College of Engineering, 2019 to 2023. First Class with Distinction, CGPA 8.77/10, with Honours in Computer Vision and Automation.</p>
-      <h3 style="margin-top:36px">Core Cluster Operations Intern</h3>
-      <p>Vodafone Idea, Pune, January to April 2023. I monitored LTE core KPIs and alarms during 24/7 operations, and wrote incident procedures that improved response time by 15%.</p>
     </div>
   </div>
   <div class="block">
@@ -164,22 +192,25 @@
   </div>
 </section>
 
-<section class="place" id="skills" style="padding-top:clamp(56px,8vw,120px)">
-  <h2 data-stop>Skills</h2>
-  <dl class="block skills">
-    <div><dt>5G and telecom</dt><dd>Private 5G, 5G SA, 5G core, gNodeB, 4G/5G core (MME, SGW, PGW), LTE, VoLTE, IMS, UE testing, 3GPP, RF troubleshooting</dd></div>
-    <div><dt>Networking</dt><dd>TCP/IP, routing, switching, BGP, OSPF, NAT, DHCP, DNS, VLANs, subnetting, Wireshark, packet analysis</dd></div>
-    <div><dt>Systems engineering</dt><dd>Requirements, integration, FAT and soak testing, verification and validation, design reviews, change control, technical reports</dd></div>
-    <div><dt>Platforms</dt><dd>Linux, edge computing, Docker, AWS, Raspberry Pi</dd></div>
-    <div><dt>Programming</dt><dd>Python, Bash, C, C++, SQL, MATLAB, Git</dd></div>
-    <div><dt>Operations</dt><dd>24/7 on-call, incident response, root cause analysis, KPI and SLA monitoring, procedures and runbooks</dd></div>
-  </dl>
+<section class="place flow" id="skills">
+  <h2 data-stop>Skills, with proof</h2>
+  <div class="block proof" role="table" aria-label="Skills, where I used them, and the tools">
+    <div role="row" class="top"><b role="columnheader">Skill</b><b role="columnheader">Where I used it</b><b role="columnheader">Tools and methods</b></div>
+    <div role="row"><b role="rowheader">Production reliability</b><span role="cell">99.9% uptime for 10M+ subscribers, and every scheduled maintenance window completed with zero downtime.</span><span role="cell" class="tools">KPI and SLA monitoring, change control, rollback, capacity planning</span></div>
+    <div role="row"><b role="rowheader">Incident response</b><span role="cell">24/7 on-call at Vodafone Idea. I now lead fault investigations at JET.</span><span role="cell" class="tools">Root cause analysis, Wireshark, packet analysis, runbooks</span></div>
+    <div role="row"><b role="rowheader">Automation and code</b><span role="cell">Python fault detection that helped cut downtime by 25%.</span><span role="cell" class="tools">Python, PowerShell, Bash, SQL, C, C++, Git</span></div>
+    <div role="row"><b role="rowheader">Networking</b><span role="cell">A private 5G network built end to end, and a core network run in production.</span><span role="cell" class="tools">Network architecture, TCP/IP, routing, switching, BGP, OSPF, NAT, DHCP, DNS, VLANs</span></div>
+    <div role="row"><b role="rowheader">5G and telecom</b><span role="cell">Device testing at JET, and 5G traffic migration design at Vodafone Idea.</span><span role="cell" class="tools">5G SA, 5G core, gNodeB, LTE, MME, SGW, PGW, VoLTE, IMS, 3GPP, RF troubleshooting</span></div>
+    <div role="row"><b role="rowheader">Systems and testing</b><span role="cell">Factory acceptance and soak testing, requirements and design reviews at JET.</span><span role="cell" class="tools">Linux, edge computing, Docker, AWS, Raspberry Pi, integration, verification</span></div>
+    <div role="row"><b role="rowheader">Data and machine learning</b><span role="cell">MSc dissertation and three IEEE papers, one as first author.</span><span role="cell" class="tools">MATLAB, Python, OpenCV, Random Forest, SVM, signal processing</span></div>
+    <div role="row"><b role="rowheader">Communication</b><span role="cell">Represented 150+ MSc students, and spoke to 200+ prospective students at 10+ open days.</span><span role="cell" class="tools">Formal reports, vendor work, English, Hindi, Marathi</span></div>
+  </div>
   <p class="small" style="margin-top:32px">Professional certificates through Coursera: AWS Cloud Solutions Architect (June 2024) and IBM IT Support (April 2024).</p>
 </section>
 
 <section class="place tint end" id="contact">
   <h2>Get in touch</h2>
-  <p>I am always glad to talk about 5G, wireless systems and network engineering. Email is the quickest way to reach me.</p>
+  <p>I am always glad to talk about networks, automation and keeping systems running. Email is the quickest way to reach me.</p>
   <p class="actions" data-stop><a class="btn" href="mailto:nandinisakhare05@gmail.com">nandinisakhare05@gmail.com</a><a class="btn line" href="https://linkedin.com/in/nandini-sakhare/">LinkedIn</a><a class="btn line" href="Nandini_Sakhare_CV.pdf">Download CV</a></p>
 </section>
 </main>
