@@ -35,10 +35,11 @@
   <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
     <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
     <a href="#jet">JET</a>
     <a href="#imperial">Imperial</a>
     <a href="#vodafone">Vodafone</a>
-    <a href="#skills">Skills</a>
+    <a href="#papers">Papers</a>
     <a href="#contact">Contact</a>
   </nav>
   <button id="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
@@ -52,8 +53,9 @@
 <section class="hero" id="top">
   <div class="intro">
     <h1>Nandini Sakhare</h1>
+    <p class="where">Systems Engineer, Farnborough, UK</p>
     <p class="lead">I keep networks running, and automate how faults are found.</p>
-    <p>At Vodafone Idea I helped run the 4G/5G core for <b>10M+ subscribers</b> at <b>99.9% uptime</b>, and my Python fault detection helped cut downtime by <b>25%</b>. I now build and troubleshoot private 5G networks as a Systems Engineer at JET Connectivity. MSc, Imperial College London.</p>
+    <p>At Vodafone Idea I helped run the 4G/5G core for <b>10M+ subscribers</b> at <b>99.9% uptime</b>, and my Python fault detection helped cut downtime by <b>25%</b>. I now build and troubleshoot private 5G networks at JET Connectivity. MSc, Imperial College London.</p>
     <p class="actions"><a class="btn" href="Nandini_Sakhare_CV.pdf">Download CV</a><a class="btn line" href="mailto:nandinisakhare05@gmail.com">Email me</a><a class="btn line" href="https://linkedin.com/in/nandini-sakhare/">LinkedIn</a></p>
   </div>
   <img src="images/nandini.webp" srcset="images/nandini-480.webp 480w, images/nandini.webp 840w" sizes="(max-width:760px) 100vw, 44vw" width="840" height="1120" alt="Nandini Sakhare" fetchpriority="high">
@@ -104,6 +106,22 @@
   </div>
 </section>
 
+<section class="place flow" id="skills">
+  <h2 data-stop>Skills, with proof</h2>
+  <div class="block proof" role="table" aria-label="Skills, where I used them, and the tools">
+    <div role="row" class="top"><b role="columnheader">Skill</b><b role="columnheader">Where I used it</b><b role="columnheader">Tools and methods</b></div>
+    <div role="row"><b role="rowheader">Production reliability</b><span role="cell">99.9% uptime for 10M+ subscribers, and every scheduled maintenance window completed with zero downtime.</span><span role="cell" class="tools">KPI and SLA monitoring, change control, rollback, capacity planning</span></div>
+    <div role="row"><b role="rowheader">Incident response</b><span role="cell">24/7 on-call at Vodafone Idea. I now lead fault investigations at JET.</span><span role="cell" class="tools">Root cause analysis, Wireshark, packet analysis, runbooks</span></div>
+    <div role="row"><b role="rowheader">Automation and code</b><span role="cell">Python fault detection that helped cut downtime by 25%.</span><span role="cell" class="tools">Python, PowerShell, Bash, SQL, C, C++, Git</span></div>
+    <div role="row"><b role="rowheader">Networking</b><span role="cell">A private 5G network built end to end, and a core network run in production.</span><span role="cell" class="tools">Network architecture, TCP/IP, routing, switching, BGP, OSPF, NAT, DHCP, DNS, VLANs</span></div>
+    <div role="row"><b role="rowheader">5G and telecom</b><span role="cell">Device testing at JET, and 5G traffic migration design at Vodafone Idea.</span><span role="cell" class="tools">5G SA, 5G core, gNodeB, LTE, MME, SGW, PGW, VoLTE, IMS, 3GPP, RF troubleshooting</span></div>
+    <div role="row"><b role="rowheader">Systems and testing</b><span role="cell">Factory acceptance and soak testing, requirements and design reviews at JET.</span><span role="cell" class="tools">Linux, edge computing, Docker, AWS, Raspberry Pi, integration, verification</span></div>
+    <div role="row"><b role="rowheader">Data and machine learning</b><span role="cell">MSc dissertation and three IEEE papers, one as first author.</span><span role="cell" class="tools">MATLAB, Python, OpenCV, Random Forest, SVM, signal processing</span></div>
+    <div role="row"><b role="rowheader">Communication</b><span role="cell">Represented 150+ MSc students, and spoke to 200+ prospective students at 10+ open days.</span><span role="cell" class="tools">Formal reports, vendor work, English, Hindi, Marathi</span></div>
+  </div>
+  <p class="small" style="margin-top:32px">Professional certificates through Coursera: AWS Cloud Solutions Architect (June 2024) and IBM IT Support (April 2024).</p>
+</section>
+
 <section class="place flow" id="jet">
   <h2 data-stop>JET Connectivity</h2>
   <p class="when"><b>Systems Engineer</b>, Farnborough, September 2026 to now</p>
@@ -126,7 +144,7 @@
   <div class="block cols even">
     <div>
       <h3>Separating heart sounds from lung sounds</h3>
-      <p>This was my dissertation. When a doctor listens to a chest, the heartbeat covers the breathing. I built a MATLAB pipeline that takes four microphone signals, pulls the two apart with tensor decomposition (CPD/PARAFAC), then classifies the lung sound into six types.</p>
+      <p>When a doctor listens to a chest, the heartbeat covers the breathing. For my dissertation I built a MATLAB pipeline that pulls the two apart from four microphone signals, using tensor decomposition (CPD/PARAFAC), then sorts the lung sound into six types.</p>
       <p>A Random Forest reached <b>80.95%</b> cross-validation accuracy on the separated lung sounds. A linear SVM on the unseparated mixtures scored 97.93%, but it relied partly on heart sounds. Separation gives up some accuracy for features a clinician can interpret.</p>
     </div>
     <div>
@@ -139,12 +157,8 @@
         <p style="--v:78.6%"><span>Pleural rub</span><i></i><b>22 of 28</b></p>
         <p style="--v:60.7%"><span>Rhonchi</span><i></i><b>17 of 28</b></p>
       </div>
-      <p class="small">Random Forest, after separation. “Tensor-Based Convolutive Blind Source Separation for Pulmonary Sound Processing”, supervised by Prof. Saeid Sanei. Recordings from a clinical manikin (HLS-CMDS dataset), mixed in simulation.</p>
+      <p class="small">Random Forest, after separation. Recordings from a clinical manikin (HLS-CMDS dataset), mixed in simulation. Supervised by Prof. Saeid Sanei.</p>
     </div>
-  </div>
-  <div class="block cols even">
-    <div><h3>OFDM and MIMO</h3><p>I simulated OFDM over multipath channels in MATLAB, measured error rates for different cyclic prefixes and modulation orders, designed MIMO precoders in CVX, and compared LS with MMSE channel estimation.</p></div>
-    <div><h3>Adaptive filtering</h3><p>I implemented LMS, NLMS, CLMS and ACLMS, and applied them to channel identification, self-interference cancellation and wind speed prediction.</p></div>
   </div>
   <div class="block cols">
     <div>
@@ -164,7 +178,10 @@
   <h2 data-stop>Vodafone Idea</h2>
   <p class="when"><b>Data Core Network Engineer</b>, Nagpur, August 2023 to July 2024</p>
   <div class="block cols">
-    <p class="big">Running the core network behind 10M+ mobile subscribers.</p>
+    <div>
+      <p class="big">Running the core network behind 10M+ mobile subscribers.</p>
+      <figure class="award"><img src="images/vodafone-award.webp" width="960" height="644" loading="lazy" alt="Nandini holding a framed Certificate of Excellence beside a Nagpur Gladiators banner"><figcaption>Certificate of Excellence, Best Zone Member for Nagpur, Q4 FY24</figcaption></figure>
+    </div>
     <ul class="duties">
       <li><b>Operations</b><span>I operated the live 4G/5G core (MME, SGW, PGW) and sustained 99.9% uptime, watching latency, throughput and packet loss.</span></li>
       <li><b>Incidents</b><span>I resolved high severity incidents through root cause analysis and Wireshark packet analysis.</span></li>
@@ -172,40 +189,25 @@
       <li><b>Internship</b><span>In Pune, January to April 2023, I monitored the LTE core in 24/7 operations and wrote incident procedures that improved response time by 15%.</span></li>
     </ul>
   </div>
-  <div class="block cols even">
-    <div class="photos">
-      <figure><img src="images/vodafone-award.webp" width="960" height="644" loading="lazy" alt="Nandini holding a framed Certificate of Excellence beside a Nagpur Gladiators banner"><figcaption>Vodafone Idea Certificate of Excellence, Best Zone Member for Nagpur, Q4 FY24</figcaption></figure>
-      <figure><img src="images/graduation.webp" width="800" height="816" loading="lazy" alt="Nandini in graduation dress holding her degree certificate"><figcaption>Graduating from YCCE</figcaption></figure>
-    </div>
-    <div>
-      <h3>B.E. Electronics and Telecommunications Engineering</h3>
-      <p>Yeshwantrao Chavan College of Engineering, 2019 to 2023. First Class with Distinction, CGPA 8.77/10, with Honours in Computer Vision and Automation.</p>
-    </div>
-  </div>
-  <div class="block">
-    <h3>IEEE papers</h3>
-    <ul class="papers">
-      <li><a href="https://doi.org/10.1109/ICETEMS56252.2022.10093543">Performance Evaluation of Predictive Models for Breast Cancer Classification</a><p>First author, ICETEMS 2022. KNN did best of five models, with 98.24% accuracy and 99.18% precision.</p></li>
-      <li><a href="https://doi.org/10.1109/ICIDCA56705.2023.10099906">Deploying a Sliding Gate by Utilizing Computer Vision and Machine Learning Techniques</a><p>Co-author, ICIDCA 2023. A gate prototype that opens by face recognition, using a Raspberry Pi and an ESP8266.</p></li>
-      <li><a href="https://doi.org/10.1109/ICETEMS56252.2022.10093641">Framework for Alzheimer Diseases Classification using Machine Learning Algorithms</a><p>Co-author, ICETEMS 2022. SVM reached 96% accuracy on a dataset of 373 patients.</p></li>
-    </ul>
-  </div>
 </section>
 
-<section class="place flow" id="skills">
-  <h2 data-stop>Skills, with proof</h2>
-  <div class="block proof" role="table" aria-label="Skills, where I used them, and the tools">
-    <div role="row" class="top"><b role="columnheader">Skill</b><b role="columnheader">Where I used it</b><b role="columnheader">Tools and methods</b></div>
-    <div role="row"><b role="rowheader">Production reliability</b><span role="cell">99.9% uptime for 10M+ subscribers, and every scheduled maintenance window completed with zero downtime.</span><span role="cell" class="tools">KPI and SLA monitoring, change control, rollback, capacity planning</span></div>
-    <div role="row"><b role="rowheader">Incident response</b><span role="cell">24/7 on-call at Vodafone Idea. I now lead fault investigations at JET.</span><span role="cell" class="tools">Root cause analysis, Wireshark, packet analysis, runbooks</span></div>
-    <div role="row"><b role="rowheader">Automation and code</b><span role="cell">Python fault detection that helped cut downtime by 25%.</span><span role="cell" class="tools">Python, PowerShell, Bash, SQL, C, C++, Git</span></div>
-    <div role="row"><b role="rowheader">Networking</b><span role="cell">A private 5G network built end to end, and a core network run in production.</span><span role="cell" class="tools">Network architecture, TCP/IP, routing, switching, BGP, OSPF, NAT, DHCP, DNS, VLANs</span></div>
-    <div role="row"><b role="rowheader">5G and telecom</b><span role="cell">Device testing at JET, and 5G traffic migration design at Vodafone Idea.</span><span role="cell" class="tools">5G SA, 5G core, gNodeB, LTE, MME, SGW, PGW, VoLTE, IMS, 3GPP, RF troubleshooting</span></div>
-    <div role="row"><b role="rowheader">Systems and testing</b><span role="cell">Factory acceptance and soak testing, requirements and design reviews at JET.</span><span role="cell" class="tools">Linux, edge computing, Docker, AWS, Raspberry Pi, integration, verification</span></div>
-    <div role="row"><b role="rowheader">Data and machine learning</b><span role="cell">MSc dissertation and three IEEE papers, one as first author.</span><span role="cell" class="tools">MATLAB, Python, OpenCV, Random Forest, SVM, signal processing</span></div>
-    <div role="row"><b role="rowheader">Communication</b><span role="cell">Represented 150+ MSc students, and spoke to 200+ prospective students at 10+ open days.</span><span role="cell" class="tools">Formal reports, vendor work, English, Hindi, Marathi</span></div>
+<section class="place flow" id="papers">
+  <h2 data-stop>First degree and papers</h2>
+  <p class="when"><b>B.E. Electronics and Telecommunications Engineering</b>, YCCE, Nagpur, 2019 to 2023</p>
+  <div class="block cols">
+    <div>
+      <p>I graduated from Yeshwantrao Chavan College of Engineering with First Class with Distinction, CGPA 8.77/10, and Honours in Computer Vision and Automation.</p>
+      <figure class="award"><img src="images/graduation.webp" width="800" height="816" loading="lazy" alt="Nandini in graduation dress holding her degree certificate"><figcaption>Graduating from YCCE</figcaption></figure>
+    </div>
+    <div>
+      <h3>Three IEEE papers</h3>
+      <ul class="papers">
+        <li><a href="https://doi.org/10.1109/ICETEMS56252.2022.10093543">Performance Evaluation of Predictive Models for Breast Cancer Classification</a><p>First author, ICETEMS 2022. KNN did best of five models, with 98.24% accuracy and 99.18% precision.</p></li>
+        <li><a href="https://doi.org/10.1109/ICIDCA56705.2023.10099906">Deploying a Sliding Gate by Utilizing Computer Vision and Machine Learning Techniques</a><p>Co-author, ICIDCA 2023. A gate prototype that opens by face recognition, using a Raspberry Pi and an ESP8266.</p></li>
+        <li><a href="https://doi.org/10.1109/ICETEMS56252.2022.10093641">Framework for Alzheimer Diseases Classification using Machine Learning Algorithms</a><p>Co-author, ICETEMS 2022. SVM reached 96% accuracy on a dataset of 373 patients.</p></li>
+      </ul>
+    </div>
   </div>
-  <p class="small" style="margin-top:32px">Professional certificates through Coursera: AWS Cloud Solutions Architect (June 2024) and IBM IT Support (April 2024).</p>
 </section>
 
 <section class="place tint end" id="contact">
